@@ -7,7 +7,7 @@ import os
 
 LINE = (
     "Thank you for your message. I'm out of office indefinitely, "
-    "having finally understood that 'make it pop' is a threat."
+    "having finally understood that 'make it pop' was a threat."
 )
 
 os.makedirs("/output", exist_ok=True)
